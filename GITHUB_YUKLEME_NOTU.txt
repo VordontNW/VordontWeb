@@ -1,0 +1,14 @@
+VORDONTNW - GUNCELLEME NOTU
+
+Bu pakette market sayfasi shop.html olarak urun kartlari ve test satin alma akisi ile guncellenmistir.
+Logo dosyasinin adi vlogo.png olarak degistirilmistir; HTML dosyalarindaki logo yolları da buna gore duzenlenmistir.
+
+GitHub'a yuklerken:
+1. ZIP'i bilgisayarinda/telefonunda cikart.
+2. ZIP'in icindeki VordontWeb-main klasorune gir.
+3. Klasorun ICINDEKI dosyalari GitHub deposunun kok dizinine yukle.
+4. GitHub "Upload files" ekraninda mevcut shop.html dosyasinin degistirildigini kontrol et.
+5. Commit changes yap.
+6. Siteyi yenilerken onbellek icin Ctrl+F5 (telefonda gizli sekme) kullan.
+
+Satin alma ve redeem kodu akisi su an demo amaclidir; gercek odeme ve guvenli kod dogrulamasi sunucu tarafi gerektirir.
